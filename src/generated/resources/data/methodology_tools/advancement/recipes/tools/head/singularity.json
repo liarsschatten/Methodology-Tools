@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_previous_head": {
+      "conditions": {
+        "items": [
+          {
+            "items": "methodology_tools:voidbound_head"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "methodology_tools:head/singularity"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_previous_head"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "methodology_tools:head/singularity"
+    ]
+  }
+}

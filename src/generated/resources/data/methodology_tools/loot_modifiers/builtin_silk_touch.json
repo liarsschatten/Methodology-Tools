@@ -1,0 +1,13 @@
+{
+  "type": "methodology_tools:builtin_silk_touch",
+  "conditions": [
+    {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+        "components": {
+          "methodology_tools:silk_mode": true
+        }
+      }
+    }
+  ]
+}

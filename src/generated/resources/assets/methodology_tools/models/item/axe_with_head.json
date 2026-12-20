@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "methodology_tools:item/tool/axe/base",
+    "layer1": "methodology_tools:item/tool/axe/head"
+  }
+}

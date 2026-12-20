@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "methodology_tools:terrabreaker_base"
+    },
+    {
+      "item": "methodology_tools:ferric_head"
+    }
+  ],
+  "result": {
+    "components": {
+      "methodology_tools:head": "methodology_tools:ferric"
+    },
+    "count": 1,
+    "id": "methodology_tools:terrabreaker"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "minecraft:dragon_breath"
+    },
+    "E": {
+      "item": "minecraft:end_stone_bricks"
+    },
+    "H": {
+      "item": "methodology_tools:infernal_head"
+    },
+    "P": {
+      "tag": "c:ender_pearls"
+    },
+    "S": {
+      "item": "minecraft:shulker_shell"
+    }
+  },
+  "pattern": [
+    "SBS",
+    "PHP",
+    "E E"
+  ],
+  "result": {
+    "count": 1,
+    "id": "methodology_tools:voidbound_head"
+  }
+}

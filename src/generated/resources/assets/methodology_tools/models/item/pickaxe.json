@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:item/handheld",
+  "overrides": [
+    {
+      "model": "methodology_tools:item/pickaxe_with_head",
+      "predicate": {
+        "methodology_tools:has_head": 1.0
+      }
+    },
+    {
+      "model": "methodology_tools:item/pickaxe_with_modules",
+      "predicate": {
+        "methodology_tools:has_head": 1.0,
+        "methodology_tools:has_modules": 1.0
+      }
+    }
+  ],
+  "textures": {
+    "layer0": "methodology_tools:item/tool/pickaxe/base"
+  }
+}

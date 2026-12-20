@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "methodology_tools:item/tool/dagger/base",
+    "layer1": "methodology_tools:item/tool/dagger/head",
+    "layer2": "methodology_tools:item/tool/dagger/accent"
+  }
+}

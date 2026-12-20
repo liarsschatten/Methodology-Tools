@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "H": {
+      "item": "methodology_tools:ferric_head"
+    }
+  },
+  "pattern": [
+    " D ",
+    "DHD",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "methodology_tools:crystalline_head"
+  }
+}

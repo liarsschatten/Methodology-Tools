@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "methodology_tools:item/tool/pickaxe/base",
+    "layer1": "methodology_tools:item/tool/pickaxe/head",
+    "layer2": "methodology_tools:item/tool/pickaxe/accent"
+  }
+}
